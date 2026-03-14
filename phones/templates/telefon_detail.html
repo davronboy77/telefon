@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Telefon batafsil</title>
+
+<style>
+
+body{
+    background:#eee;
+    font-family:Arial;
+}
+
+.wrapper{
+    width:850px;
+    margin:auto;
+    border:5px solid black;
+    padding:30px;
+}
+
+/* yuqori qism */
+.top{
+    display:flex;
+    justify-content:space-between;
+}
+
+/* rasm */
+.image-box{
+    border:4px solid red;
+    border-radius:15px;
+    padding:5px;
+}
+
+.image-box img{
+    width:300px;
+    height:400px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* info bloklari */
+.info{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.box{
+    border:4px solid red;
+    border-radius:15px;
+    padding:10px 25px;
+    width:200px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* komment */
+.comment{
+    border:4px solid red;
+    border-radius:15px;
+    margin-top:40px;
+    padding:30px;
+}
+
+.comment-title{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.comment-text{
+    margin-top:20px;
+    font-size:18px;
+}
+
+a{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="top">
+
+<div class="image-box">
+<img src="{{ phone.rasm.url }}">
+</div>
+
+<div class="info">
+
+<div class="box">
+MODELI<br>
+{{ phone.modeli }}
+</div>
+
+<div class="box">
+XOTIRASI<br>
+{{ phone.xotirasi }}
+</div>
+
+<div class="box">
+RANGI<br>
+{{ phone.rangi }}
+</div>
+
+<div class="box">
+NARXI<br>
+{{ phone.narxi }}
+</div>
+
+<div class="box">
+REYTINGI<br>
+{{ phone.retinggi }}
+</div>
+
+</div>
+
+</div>
+
+<div class="comment">
+
+<div class="comment-title">
+KAMENTLAR
+</div>
+
+<div class="comment-text">
+{{ phone.kament }}
+</div>
+
+</div>
+
+<a href="/">Orqaga qaytish</a>
+
+</div>
+
+</body>
+</html>
